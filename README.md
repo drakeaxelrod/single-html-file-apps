@@ -22,6 +22,7 @@ Each file in this repository is a standalone web app. Just download and open in 
 | `slots.html`  | A classic slot machine game.            |
 | `snake.html`  | A retro Snake game.                     |
 | `wishly.html` | A minimalist wish list app.             |
+| `clouds.html` | WebGPU sky (flashes) and WGSL viewer.   |
 | `pong.py`     | A Python version of the Pong game.      |
 
 > 💡 Tip: Use your browser’s `Save As` feature to download any app locally.
